@@ -1,4 +1,4 @@
-# Masum | Software Engineer & Research Assistant
+# Masum | Computer Science & Engineering student | App developer | Web developer
 
 A Computer Science & Engineering student specializing in Computer Vision, Full-Stack Web Development, and Mobile Application Architectures. Active in computer vision research and building end-to-end, high-performance systems with modern frameworks.
 
